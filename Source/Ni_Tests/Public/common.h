@@ -4,4 +4,4 @@
 
 #include "CoreMinimal.h"
 #include "FunctionalTest.h"
-#include "Ni/public/Ni.h"
+#include "Ni/Ni.h"
